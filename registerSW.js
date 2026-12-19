@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/anigruv-beta/sw.js', { scope: '/anigruv-beta/' })})}

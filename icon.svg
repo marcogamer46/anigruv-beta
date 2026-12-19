@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0E1116" />
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer Gruvbox Orange Play Triangle -->
+    <polygon
+      points="142,102 414,256 142,410"
+      stroke="#F97316"
+      stroke-width="38"
+    />
+    <!-- Interlocking Amber-Gold Hairpin + Inner Triangle Accent -->
+    <path
+      d="M104 374 L328 150 A34 34 0 0 1 376 198 L272 302"
+      stroke="#FBBF24"
+      stroke-width="26"
+    />
+    <polygon
+      points="196,196 300,256 196,316"
+      stroke="#FBBF24"
+      stroke-width="24"
+    />
+    <!-- Signature Hairpin Cutout Spark -->
+    <line x1="286" y1="220" x2="314" y2="192" stroke="#F97316" stroke-width="18" />
+  </g>
+</svg>
